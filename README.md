@@ -4,7 +4,7 @@ An interactive botanical dream by Christina Wang — an immersive woodland that 
 
 ## Run locally
 
-No npm install or build step is required. From the repository root:
+The GitHub repository includes the complete source in `source.zip`. Download and extract it (or unzip it from the repository root). No npm install or build step is required. From the extracted project directory:
 
 ```sh
 python3 -m http.server 8000 --directory dist
@@ -15,7 +15,8 @@ Open http://localhost:8000 in your browser.
 ## Experience
 
 - Plant cosmos, poppies, moonflowers, irises, and dahlias with a click or touch.
-- Scroll or use a two-finger gesture to move through the forest's layered perspective.
+- On phones and tablets, swipe up/down to walk through the woodland, swipe sideways to look around, and tap to plant without accidentally sowing while navigating.
+- The Explore depth slider provides direct forward/back navigation in portrait and landscape. On desktop, scroll to move through the forest's layered perspective.
 - Choose Moonlight, Rose Dawn, or Golden Hour.
 - Watch Blender-rendered blossoms unfold, insects roam, and moving light shafts illuminate the garden.
 - The experience supports reduced motion, keyboard planting, local browser persistence, and image export.
